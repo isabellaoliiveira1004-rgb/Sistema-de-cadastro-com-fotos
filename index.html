@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ 
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cadastro de Alunos com Foto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+ 
+<body>
+   
+    <div class="container">
+        <div class="header">
+            <img src="Logo.png" alt="Logo" />
+            <h1>Cadastro de Alunos</h1>
+        </div>
+   
+        <form id="formAluno" autocomplete="off">
+            <input type="text" id="nome" placeholder="Nome" required />
+            <input type="number" id="idade" placeholder="Idade" required min="1" />
+            <input type="text" id="curso" placeholder="Curso" required />
+            <input type="email" id="email" placeholder="E-mail" required />
+ 
+            <label class="custom-file-upload" for="foto">FOTO</label>
+            <input type="file" id="foto" accept="image/*" />
+ 
+            <button id="btnAdd" type="submit">Adicionar</button>
+        </form>
+ 
+        <div class="search-container">
+            <input type="text" id="busca" placeholder="Buscar por nome ou curso..." />
+        </div>
+ 
+        <div class="counter">Total de alunos: <span id="total">0</span></div>
+ 
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Foto</th>
+                        <th>Nome</th>
+                        <th>Idade</th>
+                        <th>Curso</th>
+                        <th>E-mail</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="listaAlunos"></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+ 
+</html>
